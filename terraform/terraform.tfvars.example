@@ -1,0 +1,15 @@
+# コピーして terraform.tfvars として使う例（秘密情報は書かない）。
+# ZIP は先に scripts/build.sh で artifacts/sample.zip と artifacts/analyzer.zip を生成する。
+# validate だけなら ZIP が無くても通過する。apply には実 ZIP が必須。
+
+aws_region  = "ap-northeast-1"
+environment = "dev"
+service     = "sample"
+
+# sample_zip_path  = "../artifacts/sample.zip"
+# analyzer_zip_path = "../artifacts/analyzer.zip"
+
+log_retention_days = 365
+
+# alarm_email = "operator@example.com"
+# existing_sns_topic_arn = ""

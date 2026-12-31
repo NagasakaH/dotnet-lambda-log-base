@@ -22,3 +22,29 @@ e2e/.terraform/
 e2e/.terraform.lock.hcl
 e2e/terraform.tfstate
 e2e/terraform.tfstate.backup
+
+# Local-only artifacts (per build.sh)
+artifacts/
+.tools/
+
+# Local AWS settings, Terraform inputs, output and plans
+.aws/
+.env
+.env.*
+*.tfvars
+*.tfvars.json
+*.tfplan.*
+tfplan
+crash.log
+crash.*.log
+*.pem
+*.key
+
+# Logs, extracts and local test output
+*.log
+*.log.zst
+*.json.gz
+*.zip
+__pycache__/
+*.py[cod]
+TestResults/

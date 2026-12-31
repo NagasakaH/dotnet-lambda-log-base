@@ -1,0 +1,11 @@
+{
+  "profile": "",
+  "region": "ap-northeast-1",
+  "configuration": "Release",
+  "function-runtime": "dotnet10",
+  "function-memory-size": 256,
+  "function-timeout": 60,
+  "function-handler": "LogAnalyzer::LogAnalyzer.Function::FunctionHandler",
+  "function-architecture": "x86_64",
+  "framework": "net10.0"
+}
